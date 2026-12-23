@@ -169,19 +169,6 @@
     "beta":1.35
   },
   {
-    "ticker":"ARE",
-    "name":"Alexandria Real Estate Equities",
-    "sector":"Real Estate",
-    "price":48.08,
-    "market_cap_b":8.4,
-    "pe":null,
-    "dividend_yield":6.02,
-    "profit_margin":-36.1,
-    "revenue_growth":-11.5,
-    "roe":-4.1,
-    "beta":1.18
-  },
-  {
     "ticker":"ALGN",
     "name":"Align Technology",
     "sector":"Health Care",
@@ -1259,6 +1246,19 @@
     "revenue_growth":-1.0,
     "roe":27.5,
     "beta":0.7
+  },
+  {
+    "ticker":"LNG",
+    "name":"Cheniere Energy",
+    "sector":"Energy",
+    "price":null,
+    "market_cap_b":null,
+    "pe":null,
+    "dividend_yield":null,
+    "profit_margin":null,
+    "revenue_growth":null,
+    "roe":null,
+    "beta":null
   },
   {
     "ticker":"CVX",
@@ -4160,19 +4160,6 @@
     "beta":1.22
   },
   {
-    "ticker":"MOS",
-    "name":"Mosaic Company (The)",
-    "sector":"Materials",
-    "price":22.31,
-    "market_cap_b":7.1,
-    "pe":148.7,
-    "dividend_yield":3.94,
-    "profit_margin":0.4,
-    "revenue_growth":14.4,
-    "roe":0.6,
-    "beta":0.82
-  },
-  {
     "ticker":"MSI",
     "name":"Motorola Solutions",
     "sector":"Information Technology",
@@ -5120,6 +5107,19 @@
     "revenue_growth":11.9,
     "roe":27.2,
     "beta":1.54
+  },
+  {
+    "ticker":"ROIV",
+    "name":"Roivant Sciences",
+    "sector":"Health Care",
+    "price":null,
+    "market_cap_b":null,
+    "pe":null,
+    "dividend_yield":null,
+    "profit_margin":null,
+    "revenue_growth":null,
+    "roe":null,
+    "beta":null
   },
   {
     "ticker":"ROL",
